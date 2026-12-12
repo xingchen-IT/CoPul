@@ -2,7 +2,7 @@
 
 > 把 CPU、GPU、内存、硬盘、网络、帧率贴在 Windows 任务栏上。三种视图、点击穿透、全屏游戏自动让路。
 
-<sub><b>0.1.1</b> · <a href="LICENSE">GPL-3.0</a> 自由软件 · Windows 10 / 11 x64 · <a href="CHANGELOG.md">更新记录</a></sub>
+<sub><b>0.1.2</b> · <a href="LICENSE">GPL-3.0</a> 自由软件 · Windows 10 / 11 x64 · <a href="CHANGELOG.md">更新记录</a></sub>
 
 <img src="docs/screenshots/main.png" width="640" alt="CoPul 大窗口（管理员模式：CPU / GPU 占用、温度、功耗、帧率、趋势）">
 
@@ -34,12 +34,12 @@ CoPul 是一个**常驻托盘**的实时硬件监控小工具。它不弹大窗�
 
 | 文件 | 体积 | 说明 |
 | --- | --- | --- |
-| `CoPul-0.1.1-setup-x64.exe` | 47.4 MB | 安装版，**推荐**。进开始菜单与「应用」列表，可自定义安装路径，卸载干净 |
-| `CoPul-0.1.1-win-x64.zip` | 60.5 MB | 免安装版，解压即用，适合放 U 盘或不想写注册表 |
+| `CoPul-0.1.2-setup-x64.exe` | 47.4 MB | 安装版，**推荐**。进开始菜单与「应用」列表，可自定义安装路径，卸载干净 |
+| `CoPul-0.1.2-win-x64.zip` | 60.5 MB | 免安装版，解压即用，适合放 U 盘或不想写注册表 |
 
 两个包都是自包含的，**不需要预装 .NET 运行时**；安装包是用户级安装（装到
 `%LOCALAPPDATA%\Programs\CoPul`），**不弹 UAC**。完整说明见
-[RELEASE-v0.1.1.md](docs/RELEASE-v0.1.1.md)。
+[RELEASE-v0.1.2.md](docs/RELEASE-v0.1.2.md)。
 
 > 首次运行会被 SmartScreen 拦一下 —— 本程序没有代码签名证书，Windows 只是没见过这个发布者。
 > 点「更多信息」→「仍要运行」即可。附件旁边的 `.sha256` 可自行校验。
