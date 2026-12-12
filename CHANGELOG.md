@@ -3,6 +3,20 @@
 本文件记录 CoPul 各版本的对外变更。版本号遵循[语义化版本](https://semver.org/lang/zh-CN/)，
 格式参照 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)。
 
+## [0.1.2] — 2026-12-12
+
+### 修复
+
+- **悬浮窗的「点击穿透」从来没有真正生效过。** 原来靠 `WM_NCHITTEST` 返回 `HTTRANSPARENT` 让路，
+  但这个返回值只在**同一线程**的窗口之间传递消息，游戏在另一个进程 —— 点击既没落到游戏、
+  也没被悬浮窗处理，直接消失；全屏期间还会把悬浮窗激活，导致游戏掉出全屏、任务栏条重新出现。
+  现在改为跨进程真正有效的 `WS_EX_LAYERED | WS_EX_TRANSPARENT`，左右键都能穿过悬浮窗落到游戏上。
+
+### 变更
+
+- **悬浮窗改为分层窗口**（`AllowsTransparency`）。代价：文字抗锯齿由 ClearType 降为灰度，
+  DWM 系统阴影不再绘制。任务栏条与大窗口不受影响。
+
 ## [0.1.1] — 2026-11-05
 
 首个公开发布版本。以 GPL-3.0 自由软件发布，提供自包含的安装包与免安装压缩包，
@@ -52,4 +66,5 @@
 内部预览版，未公开发布、未提供下载。功能范围与 0.1.1 基本一致，区别在于许可为专有协议、
 以散装 dll 形式发布。
 
+[0.1.2]: https://github.com/xingchen-IT/CoPul/releases/tag/v0.1.2
 [0.1.1]: https://github.com/xingchen-IT/CoPul/releases/tag/v0.1.1
